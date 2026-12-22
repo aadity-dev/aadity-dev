@@ -1,9 +1,9 @@
 <img src="https://raw.githubusercontent.com/aadity-dev/aadity-dev/fc2b66e9b2a0cfcbbcd74dac526a3cfd21a860e8/flow.svg" width="100%" alt="Aditya — Machine learning and systems.">
 
 <p align="center">
-  <a href="https://linkedin.com/in/adity11"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
-  <a href="mailto:adp6943@gmail.com"><strong>Email</strong></a> &nbsp; · &nbsp;
-  <a href="https://huggingface.co/Adit-11"><strong>Hugging Face</strong></a>
+  <a href="https://linkedin.com/in/adity11"><img src="./contact/linkedin.svg" alt="" width="22" height="22" align="middle"> <strong>LinkedIn</strong></a> &nbsp; &nbsp;
+  <a href="mailto:adp6943@gmail.com"><img src="./contact/email.svg" alt="" width="22" height="22" align="middle"> <strong>Email</strong></a> &nbsp; &nbsp;
+  <a href="https://huggingface.co/Adit-11"><img src="./contact/hugging-face.svg" alt="" width="22" height="22" align="middle"> <strong>Hugging Face</strong></a>
 </p>
 
 I study computer science at **Lovely Professional University**. I build ML tools that let people inspect a prediction and see what changes when they change the input.
