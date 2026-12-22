@@ -16,6 +16,16 @@ def get(path):
     with urlopen(req, timeout=25) as response:
         return json.load(response)
 
+# Include source languages only. Notebook documents, markup, stylesheets,
+# configuration and build files must never enter the denominator or Other.
+programming = {
+    'Python', 'C', 'C++', 'C#', 'Java', 'JavaScript', 'TypeScript', 'Go',
+    'Rust', 'Ruby', 'PHP', 'Swift', 'Kotlin', 'Dart', 'Scala', 'R', 'Julia',
+    'MATLAB', 'Lua', 'Perl', 'Shell', 'PowerShell', 'Haskell', 'Elixir',
+    'Erlang', 'Clojure', 'F#', 'OCaml', 'Objective-C', 'Objective-C++',
+    'Assembly', 'Fortran', 'Zig', 'Nim', 'Groovy', 'Solidity', 'CUDA',
+    'Visual Basic .NET', 'Pascal', 'GDScript', 'Haxe', 'D', 'Crystal',
+}
 counts = Counter()
 page = 1
 while True:
@@ -25,7 +35,7 @@ while True:
             continue
         data = get(f"repos/{owner}/{repo['name']}/languages")
         print(repo['name'], data)
-        counts.update(data)
+        counts.update({lang: size for lang, size in data.items() if lang in programming})
     if len(repos) < 100:
         break
     page += 1
@@ -33,7 +43,7 @@ while True:
 total = sum(counts.values())
 if not total:
     raise RuntimeError('No language data')
-rows = counts.most_common(5)
+rows = counts.most_common(6 if len(counts) <= 6 else 5)
 other = total - sum(n for _, n in rows)
 if other:
     rows.append(('Other', other))
