@@ -1,4 +1,4 @@
-<img src="./flow.svg?v=2" width="100%" alt="Aditya — Machine learning and systems. Open to internships.">
+<img src="./flow.svg?v=3" width="100%" alt="Aditya — Machine learning and systems.">
 
 <p align="center">
   <a href="https://linkedin.com/in/adity11"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
@@ -10,10 +10,20 @@ I study computer science at **Lovely Professional University**. I build ML tools
 
 Right now I’m fine-tuning a **vision-language model** to spot defects in images.
 
+#### Tech stack
+
 <p align="center">
-  <img src="./languages.svg" width="288" alt="Languages — Python, C++, JavaScript">
-  <img src="./tools.svg" width="288" alt="Tools — PyTorch, scikit-learn, Docker">
+  <img src="./languages.svg?v=2" width="540" alt="Python, C++, JavaScript, TypeScript, React, FastAPI"><br>
+  <img src="./tools.svg?v=2" width="540" alt="PyTorch, scikit-learn, NumPy, PostgreSQL, Redis, Docker">
 </p>
+
+#### Most used languages
+
+<p align="center">
+  <a href="https://github.com/aadity-dev/aadity-dev/blob/main/usage.svg"><img src="./usage.svg" width="600" alt="Language breakdown by bytes in public repositories"></a>
+</p>
+
+<sub>By file size across my public repositories, including notebooks. Excludes forks and this profile. [Updated daily](https://github.com/aadity-dev/aadity-dev/actions/workflows/languages.yml).</sub>
 
 **Try my models** &nbsp; [Explore Android app permissions ↗](https://huggingface.co/spaces/Adit-11/android-malware-detection) · [Test a movie review ↗](https://huggingface.co/spaces/Adit-11/bert-sentiment-analyzer)
 
