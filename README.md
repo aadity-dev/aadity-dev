@@ -1,4 +1,4 @@
-<img src="./flow.svg?v=3" width="100%" alt="Aditya — Machine learning and systems.">
+<img src="https://raw.githubusercontent.com/aadity-dev/aadity-dev/fc2b66e9b2a0cfcbbcd74dac526a3cfd21a860e8/flow.svg" width="100%" alt="Aditya — Machine learning and systems.">
 
 <p align="center">
   <a href="https://linkedin.com/in/adity11"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
@@ -13,8 +13,8 @@ Right now I’m fine-tuning a **vision-language model** to spot defects in image
 #### Tech stack
 
 <p align="center">
-  <img src="./languages.svg?v=2" width="540" alt="Python, C++, JavaScript, TypeScript, React, FastAPI"><br>
-  <img src="./tools.svg?v=2" width="540" alt="PyTorch, scikit-learn, NumPy, PostgreSQL, Redis, Docker">
+  <img src="https://raw.githubusercontent.com/aadity-dev/aadity-dev/fc2b66e9b2a0cfcbbcd74dac526a3cfd21a860e8/languages.svg" width="540" alt="Python, C++, JavaScript, TypeScript, React, FastAPI"><br>
+  <img src="https://raw.githubusercontent.com/aadity-dev/aadity-dev/fc2b66e9b2a0cfcbbcd74dac526a3cfd21a860e8/tools.svg" width="540" alt="PyTorch, scikit-learn, NumPy, PostgreSQL, Redis, Docker">
 </p>
 
 #### Most used languages
