@@ -10,6 +10,11 @@ I study computer science at **Lovely Professional University**. I build ML tools
 
 Right now I’m fine-tuning a **vision-language model** to spot defects in images.
 
+<p align="center">
+  <img src="./languages.svg" width="288" alt="Languages — Python, C++, JavaScript">
+  <img src="./tools.svg" width="288" alt="Tools — PyTorch, scikit-learn, Docker">
+</p>
+
 **Try my models** &nbsp; [Explore Android app permissions ↗](https://huggingface.co/spaces/Adit-11/android-malware-detection) · [Test a movie review ↗](https://huggingface.co/spaces/Adit-11/bert-sentiment-analyzer)
 
 <details>
