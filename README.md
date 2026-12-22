@@ -17,13 +17,13 @@ Right now I’m fine-tuning a **vision-language model** to spot defects in image
   <img src="https://raw.githubusercontent.com/aadity-dev/aadity-dev/fc2b66e9b2a0cfcbbcd74dac526a3cfd21a860e8/tools.svg" width="540" alt="PyTorch, scikit-learn, NumPy, PostgreSQL, Redis, Docker">
 </p>
 
-#### Most used languages
+#### Most used programming languages
 
 <p align="center">
-  <a href="https://github.com/aadity-dev/aadity-dev/blob/main/usage.svg"><img src="./usage.svg" width="600" alt="Language breakdown by bytes in public repositories"></a>
+  <a href="https://github.com/aadity-dev/aadity-dev/blob/main/usage.svg"><img src="https://raw.githubusercontent.com/aadity-dev/aadity-dev/main/usage.svg?source=code" width="600" alt="Programming languages by source bytes in public repositories"></a>
 </p>
 
-<sub>By file size across my public repositories, including notebooks. Excludes forks and this profile. [Updated daily](https://github.com/aadity-dev/aadity-dev/actions/workflows/languages.yml).</sub>
+<sub>By source code size in public, non-fork repositories. Excludes notebooks, markup and stylesheets. [Updated daily](https://github.com/aadity-dev/aadity-dev/actions/workflows/languages.yml).</sub>
 
 **Try my models** &nbsp; [Explore Android app permissions ↗](https://huggingface.co/spaces/Adit-11/android-malware-detection) · [Test a movie review ↗](https://huggingface.co/spaces/Adit-11/bert-sentiment-analyzer)
 
@@ -34,3 +34,7 @@ Right now I’m fine-tuning a **vision-language model** to spot defects in image
 - [Movie review sentiment](https://github.com/aadity-dev/cinematic-sentiment-bert) — My fine-tuned DistilBERT model scored **91.24% F1** on IMDb reviews.
 
 </details>
+
+<p align="right">
+  <img src="https://komarev.com/ghpvc/?username=aadity-dev&amp;style=flat-square&amp;color=30363d&amp;label=views" height="18" alt="Profile views">
+</p>
